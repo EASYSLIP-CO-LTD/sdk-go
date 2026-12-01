@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0](https://github.com/EASYSLIP-CO-LTD/sdk-go/compare/v1.0.1...v1.1.0) (2026-12-01)
+
+
+### Features
+
+* read TrueMoney Wallet results without names and verify by QR payload ([#4](https://github.com/EASYSLIP-CO-LTD/sdk-go/issues/4)) ([76b8513](https://github.com/EASYSLIP-CO-LTD/sdk-go/commit/76b85137dfc19cb3b65f66206c282b435ff791c7))
+
 ## [1.0.1](https://github.com/EASYSLIP-CO-LTD/sdk-go/compare/v1.0.0...v1.0.1) (2026-11-05)
 
 
